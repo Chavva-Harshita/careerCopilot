@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  font-family: "Inter", system-ui, -apple-system, sans-serif;
+  /* gradient bg lives here so it covers the whole viewport */
+  background: linear-gradient(135deg, #2563eb 0%, #7c3aed 100%);
+  min-height: 100vh;
+}
+
+/* Smooth scrollbar for the extracted-text box */
+.resume-output {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255 255 255 / 0.3) transparent;
+}
+.resume-output::-webkit-scrollbar {
+  width: 6px;
+}
+.resume-output::-webkit-scrollbar-thumb {
+  background: rgba(255 255 255 / 0.3);
+  border-radius: 9999px;
+}
